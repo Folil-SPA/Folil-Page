@@ -44,6 +44,13 @@ de dominio público, a escala 1:10m. public/data/chile-natural-earth.json regist
 la fuente y el procesamiento. El relieve es una aproximación visual de los Andes.
 Las conexiones ilustran actividad y no representan infraestructura ni clientes.
 
+## Portal de pagos
+
+/pagos es donde se paga Atlas con Webpay. Atlas crea el pago y envía a la persona a
+/pagos?pago=ID; el portal muestra el detalle, abre Webpay y muestra el comprobante.
+No guarda datos ni claves: todo el cobro ocurre en la función atlas-pagos de Atlas.
+NEXT_PUBLIC_PAGOS_URL permite apuntar a otra función para hacer pruebas.
+
 ## Formulario
 
 /api/contact conserva la integración SMTP existente. Configurar las variables de

@@ -1,0 +1,28 @@
+.portal { min-height: 100svh; display: flex; flex-direction: column; padding-inline: clamp(20px, 5vw, 64px); }
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--border); }
+.etiqueta { font: 500 11px/1.6 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); text-align: right; }
+.contenido { flex: 1; width: min(100%, 640px); margin-inline: auto; padding-block: clamp(32px, 8vh, 88px); }
+.tarjeta { border: 1px solid var(--border); border-radius: 20px; background: var(--surface); padding: clamp(24px, 5vw, 44px); }
+.tarjeta h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.1; letter-spacing: -.04em; }
+.nota { margin-top: 12px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.aviso { margin-bottom: 28px; padding: 16px 18px; border: 1px solid var(--accent); border-radius: 12px; background: var(--accent-dim); font-size: 14px; }
+.aviso p { margin-top: 4px; color: var(--muted); }
+.resumen { margin-top: 28px; }
+.resumen div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 16px; border-top: 1px solid var(--border); }
+.resumen dd { color: var(--muted); }
+.resumen .total dd { color: var(--text); font-size: 30px; font-weight: 600; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.prueba { font-size: 13px; font-weight: 600; color: var(--accent2); }
+.error { margin-top: 16px; color: #ff9d8a; font-size: 14px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.pie { margin-top: 24px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.datos { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px 24px; font-size: 14px; }
+.datos dt { color: var(--muted); font-size: 12px; }
+.datos dd { overflow-wrap: anywhere; }
+.cierre { padding-block: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+.cierre a { text-decoration: underline; }
+@media (max-width: 520px) { .acciones > * { width: 100%; } }
+@media print {
+  .portal, .tarjeta { background: #fff; color: #000; border-color: #ccc; }
+  .datos dt, .nota, .cierre { color: #444; }
+  .acciones, .cabecera img { display: none; }
+}
